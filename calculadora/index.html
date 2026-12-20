@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Cost Calculator: Builder Subscription vs. a Site You Own (3-Year Cost)</title>
+<meta name="description" content="Free calculator: compare what a website builder subscription really costs over 1, 3 and 5 years against a one-time website you own. No signup, works offline.">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--text:#e8eaf0;--muted:#9aa3b2;--accent:#4da3ff;--good:#3ddc84}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--text)}
+main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;line-height:1.2}.card{background:var(--card);border-radius:14px;padding:20px;margin:16px 0}
+label{display:block;margin:14px 0 6px;color:var(--muted)}input,select{width:100%;padding:14px;font-size:1rem;border-radius:10px;border:1px solid #2a2f3a;background:#0f1115;color:var(--text)}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{padding:10px;text-align:right;border-bottom:1px solid #2a2f3a}th:first-child,td:first-child{text-align:left}
+.save{color:var(--good);font-weight:700}.cta{display:block;text-align:center;background:var(--accent);color:#04101f;font-weight:700;padding:16px;border-radius:12px;text-decoration:none;margin-top:20px}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Website cost calculator: builder subscription vs. a site you own</h1>
+<p>Free, no signup. Pick your builder plan and see what it really costs over 1, 3 and 5 years — next to a one-time website you own outright.</p>
+
+<div class="card">
+<label for="plan">Website builder plan (monthly)</label>
+<select id="plan">
+<option value="17">Wix Light — $17/mo</option>
+<option value="29" selected>Wix Core — $29/mo</option>
+<option value="19">Squarespace Basic — $19/mo</option>
+<option value="27">Squarespace Core — $27/mo</option>
+<option value="12">Other builder — $12/mo</option>
+</select>
+<label for="domain">Domain per year ($)</label>
+<input id="domain" type="number" value="15" min="0">
+<label for="hosting">Hosting per year for your own site ($, 0 = free static hosting)</label>
+<input id="hosting" type="number" value="0" min="0">
+<label for="onetime">One-time cost of your own website ($)</label>
+<input id="onetime" type="number" value="99" min="0">
+
+<table aria-live="polite">
+<thead><tr><th>Period</th><th>Builder</th><th>Your own site</th><th>You save</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p><small>Builder total = monthly plan × months + domain. Own site = one-time cost + hosting + domain. Prices are editable examples — check your plan's current price. This tool was built by a small web-design service; the math stands on its own.</small></p>
+<a class="cta" href="https://alain314159.github.io/web-en-72h/">Get a one-page website you own — $99, live in 48–72 h</a>
+<p><small>You provide and pay your hosting and domain. Files are yours, no monthly builder bill.</small></p>
+</div>
+
+<div class="card">
+<h2>Why the subscription adds up</h2>
+<p>A builder feels cheap at $17–$29 a month, but it never ends: stop paying and the site goes offline, and you cannot take it with you. A static one-page site you own can run on free hosting for years, loads fast on phones, and only costs the domain renewal.</p>
+<p>Builders still win if you want to edit everything yourself every week with drag-and-drop. If your site mostly needs services, prices, photos and a contact button, owning it is usually cheaper by year one.</p>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function calc(){
+  const m=+$('plan').value,d=+$('domain').value||0,h=+$('hosting').value||0,o=+$('onetime').value||0;
+  $('rows').innerHTML=[1,3,5].map(y=>{
+    const b=m*12*y+d*y, own=o+(h+d)*y;
+    return `<tr><td>${y} year${y>1?'s':''}</td><td>$${b.toLocaleString()}</td><td>$${own.toLocaleString()}</td><td class="save">$${(b-own).toLocaleString()}</td></tr>`;
+  }).join('');
+}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));calc();
+</script>
+</body>
+</html>
