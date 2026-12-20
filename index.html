@@ -1,45 +1,93 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Simple business websites from $99 — fast, mobile-first, no monthly builder fees</title>
-<meta name="description" content="A clean one-page or small business website, built for phones first, delivered as files you own. From $99, paid in USDT. See a live demo calculator on this page.">
-<style>:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;max-width:840px;margin:0 auto;padding:20px;line-height:1.55}
-.card{border:1px solid #8884;border-radius:14px;padding:18px;margin:16px 0}.price{font-size:2rem;font-weight:800}
-a.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;margin:6px 6px 0 0}
-input{width:100%;padding:10px;border-radius:8px;border:1px solid #8886}label{display:block;margin:10px 0 4px}.small{opacity:.8;font-size:.92rem}</style></head><body>
-<p class="small">This page also contains a few affiliate links (marked where they appear). The website service below is my own offer.</p>
-<h1>Your business needs a website. It does not need a $30/month builder.</h1>
-<p>I build simple, fast websites for small businesses: services, prices, photos, map, and a tap-to-call / WhatsApp button. Mobile-first, because your customers are on phones. You own the files — no platform lock-in.</p>
-<section class="card"><p class="price">From $99</p>
-<ul><li>One-page site: hero, services, prices, gallery, contact</li>
-<li>Mobile-first, loads fast even on slow connections</li>
-<li>Your text and photos, written clearly</li>
-<li>Files are yours — you provide and pay for your own hosting and domain; I only build the site</li>
-<li>Small fixes included for 14 days after delivery</li></ul>
-<p><strong>Payment:</strong> USDT. Half to start, half when you approve the finished site. No card, no bank transfer needed.</p>
-<a class="btn" href="mailto:alaincruz446@gmail.com?subject=Website%20for%20my%20business">Email me about your site</a></section>
+<title>Small business website for $99 — mobile-first, you own the files, no monthly builder fees</title>
+<meta name="description" content="I build fast one-page websites for small businesses: services, prices, photos, map and tap-to-call/WhatsApp. $99 paid in USDT, half to start, half on approval. You own the files; you provide hosting and domain.">
+<meta property="og:title" content="Your business website for $99 — no monthly builder bill">
+<meta property="og:description" content="Mobile-first one-page site in 48–72 hours. $99 USDT, 50/50. See live demos.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is hosting included?","acceptedAnswer":{"@type":"Answer","text":"No. I only build the website. You provide and pay for your hosting and domain."}},{"@type":"Question","name":"How do I pay?","acceptedAnswer":{"@type":"Answer","text":"$99 in USDT: half to start, half when you approve the finished site."}},{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"48-72 hours once I have your text and photos."}}]}</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#14213d;--mut:#4b5563;--acc:#2563eb;--accfg:#fff;--card:#f6f8fc;--line:#dbe3f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1220;--fg:#eef2ff;--mut:#a7b0c2;--card:#151c30;--line:#26314d}}
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);margin:0;line-height:1.6;font-size:17px}
+main{max-width:920px;margin:0 auto;padding:24px 20px 96px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.12;margin:.4em 0 .3em;letter-spacing:-.02em}
+h2{font-size:1.55rem;margin:0 0 .5em} .sub{font-size:1.15rem;color:var(--mut);max-width:42em}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:14px 24px;border-radius:12px;background:var(--acc);color:var(--accfg);text-decoration:none;font-weight:700;margin:10px 10px 4px 0}
+.btn.ghost{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.micro{color:var(--mut);font-size:.95rem}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:22px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.demo{display:block;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--fg);background:var(--bg)}
+.demo b{display:block;font-size:1.05rem}.demo span{color:var(--mut);font-size:.95rem}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.price{font-size:2.6rem;font-weight:800;margin:.1em 0}.steps{counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;margin:14px 0;padding-left:52px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--acc);color:var(--accfg);display:grid;place-items:center;font-weight:800}
+input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:1rem}
+label{display:block;margin:12px 0 4px;font-weight:600}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.sticky .btn{margin:0;flex:1;justify-content:center}
+@media(min-width:760px){.sticky{display:none}main{padding-bottom:40px}}
+details{border-top:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer;min-height:44px}
+</style></head><body><main>
+<p class="micro">This page contains a few affiliate links at the bottom, marked where they appear. The website service below is my own offer.</p>
+<h1>Your business website, live in 72 hours — without a monthly builder bill</h1>
+<p class="sub">I build fast, mobile-first one-page websites for small businesses: your services, prices, photos, map, and a tap-to-call / WhatsApp button customers actually use. You own the files. No platform lock-in, no $30/month forever.</p>
+<a class="btn" href="mailto:alaincruz446@gmail.com?subject=Website%20for%20my%20business%20($99)">Email me about my site</a>
+<a class="btn ghost" href="#demos">See live demos</a>
+<p class="micro">$99 in USDT — half to start, half when you approve the finished site. You provide and pay for your hosting and domain; I only build the site.</p>
 
-<section class="card"><h2>Live demo: what could your links earn?</h2>
-<p>This working calculator is an example of what I build — interactive tools, not just static pages. Enter your traffic:</p>
-<label>Valid visits per month <input id="visits" type="number" value="1000"></label>
-<label>Average CPM (USD per 1,000 valid visits) <input id="cpm" type="number" value="3" step="0.1"></label>
-<p id="earn" style="font-weight:700"></p>
-<p class="small">Honest note: most small sites earn little from ads. A website's real job is bringing customers, not ad cents.</p></section>
+<section class="card" id="demos"><h2>Live demos — tap and judge for yourself</h2>
+<p>These are <strong>demo sites I built</strong> to show the style, speed and structure. They are not client work and the businesses shown did not hire me. Your site gets your name, your photos and your prices.</p>
+<div class="grid">
+<a class="demo" href="https://alain314159.github.io/demos/bakery-cozy-crumb-bakery.html"><span class="tag">Demo</span><b>Bakery</b><span>Menu, photos, hours, directions</span></a>
+<a class="demo" href="https://alain314159.github.io/demos/barbershop-the-barbershop.html"><span class="tag">Demo</span><b>Barbershop</b><span>Services, prices, booking button</span></a>
+<a class="demo" href="https://alain314159.github.io/demos/dental-brightsmile.html"><span class="tag">Demo</span><b>Dental clinic</b><span>Treatments, trust, tap-to-call</span></a>
+<a class="demo" href="https://alain314159.github.io/demos/boutique-blue-magnolia-boutique.html"><span class="tag">Demo</span><b>Boutique</b><span>Products, gallery, WhatsApp order</span></a>
+</div></section>
 
-<section class="card"><h2>How it works</h2><ol>
-<li>You email me what your business does, your services, prices and photos.</li>
-<li>I build a first version and send you a private preview link.</li>
-<li>You ask for changes; I fix them.</li>
-<li>You approve, pay the second half, and receive all files plus simple instructions to upload them to hosting you provide and pay for.</li></ol></section>
+<section class="card"><h2>What you get for $99</h2>
+<div class="grid">
+<div><b>Customers can act in 5 seconds</b><p>What you do, where you are, starting prices, and one obvious call/WhatsApp button — above the fold, on a phone.</p></div>
+<div><b>Fast on bad connections</b><p>Hand-built, lightweight pages. No builder bloat, no 40 plugins, loads quickly on mobile data.</p></div>
+<div><b>Yours, not rented</b><p>All files delivered to you. Move hosting whenever you want; nobody can raise your monthly fee or delete your site.</p></div>
+<div><b>Clear scope, closed price</b><p>One page: hero, services, prices, gallery, map, contact. One round of changes. Small fixes included for 14 days.</p></div>
+</div></section>
 
-<section class="card"><h2>FAQ</h2>
-<p><strong>Is hosting included?</strong> No. I only build the website. You provide and pay for your hosting and domain (hosting for a simple site can be free or a few dollars a month). Maintenance is not included unless we agree it separately.</p>
-<p><strong>Can you add online payments or bookings?</strong> Simple links to WhatsApp, calls and maps are included. Full stores are a bigger project — ask for a quote.</p>
-<p><strong>How long?</strong> Typically a few days once I have your text and photos.</p></section>
+<section class="card"><h2>How it works</h2><ol class="steps">
+<li><b>You email me</b> what your business does, your services, prices and photos.</li>
+<li><b>I build it in 48–72 hours</b> and send you a private preview link.</li>
+<li><b>You ask for changes</b> — one round included, I fix them.</li>
+<li><b>You approve and pay the second half.</b> You receive all files plus simple upload instructions for the hosting you provide and pay for.</li>
+</ol></section>
+
+<section class="card"><p class="price">$99</p>
+<p><strong>Payment:</strong> USDT, 50% to start and 50% when you approve the finished site. You see the preview before the final payment — that is the risk reversal: if the preview is not what we agreed, you do not pay the second half.</p>
+<p>Why $99 and not $250? I am building my first client list and portfolio. The scope is closed and written down before we start, so the low price does not mean surprise charges later.</p>
+<a class="btn" href="mailto:alaincruz446@gmail.com?subject=Website%20for%20my%20business%20($99)">Start my website</a></section>
+
+<section class="card"><h2>Try an interactive tool I built</h2>
+<p>Not just static pages — small calculators and tools too. Example: what could a content site earn from link ads?</p>
+<label for="visits">Valid visits per month</label><input id="visits" type="number" value="1000">
+<label for="cpm">Average CPM (USD per 1,000 valid visits)</label><input id="cpm" type="number" value="3" step="0.1">
+<p id="earn" style="font-weight:700" aria-live="polite"></p>
+<p class="micro">Honest note: most small sites earn little from ads. A business website's real job is bringing customers, not ad cents.</p></section>
+
+<section class="card"><h2>Questions, answered straight</h2>
+<details><summary>Is hosting included?</summary><p>No. I only build the website. You provide and pay for your hosting and domain — for a simple site that can be free or a few dollars a month. Maintenance is not included unless we agree it separately.</p></details>
+<details><summary>What if I don't like the preview?</summary><p>One round of changes is included. You pay the second half only when you approve, so your risk before seeing the site is the first half.</p></details>
+<details><summary>Can you add payments, bookings or a store?</summary><p>Call, WhatsApp, map and booking links are included. Full stores and payment systems are a bigger project — ask for a quote.</p></details>
+<details><summary>How long, really?</summary><p>48–72 hours once I have your text and photos. Delays usually come from waiting for material, not from building.</p></details>
+<details><summary>Why USDT?</summary><p>It is how I can get paid where I live, without cards or bank transfers. Half to start, half on approval, price closed in writing before we begin.</p></details>
+</section>
 
 <section class="card"><h2>Tools I recommend</h2>
-<p class="small">Affiliate links: I may earn a commission at no extra cost to you.</p>
-<a class="btn" href="https://fornex.com/c/fe22el/" rel="sponsored nofollow noopener">Fornex hosting</a>
-<a class="btn" href="https://shrtfly.com/ref/alaincruz446" rel="sponsored nofollow noopener">ShrtFly</a>
-<a class="btn" href="https://adfoc.us/?refid=878884" rel="sponsored nofollow noopener">AdFoc.us</a></section>
+<p class="micro">Affiliate links: I may earn a commission at no extra cost to you.</p>
+<a class="btn ghost" href="https://fornex.com/c/fe22el/" rel="sponsored nofollow noopener">Fornex hosting</a>
+<a class="btn ghost" href="https://shrtfly.com/ref/alaincruz446" rel="sponsored nofollow noopener">ShrtFly</a>
+<a class="btn ghost" href="https://adfoc.us/?refid=878884" rel="sponsored nofollow noopener">AdFoc.us</a></section>
+</main>
+<div class="sticky"><b>$99 · 48–72 h</b><a class="btn" href="mailto:alaincruz446@gmail.com?subject=Website%20for%20my%20business%20($99)">Email me</a></div>
 <script>const $=i=>document.getElementById(i);function c(){const m=(+$('visits').value||0)/1000*(+$('cpm').value||0);$('earn').textContent=`≈ $${m.toFixed(2)}/month at those numbers.`}
 document.querySelectorAll('input').forEach(i=>i.oninput=c);c();</script></body></html>
