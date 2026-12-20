@@ -1,0 +1,108 @@
+Blogger — listo para pegar
+
+Blog: webtoolsandprivacynotes.blogspot.com
+Etiquetas (Labels): small business website, local business, web design mistakes, mobile website, website tips, online marketing
+Permalink sugerido: local-business-website-mistakes-losing-customers
+
+---
+
+9 Website Mistakes That Quietly Cost Local Businesses Customers
+
+Disclosure: This article was written with AI assistance and reviewed before publishing. I also offer a website-building service of my own, which is mentioned only at the end. The advice below stands on its own whether you hire anyone or fix your site yourself.
+
+Most local business websites do not lose customers because they look ugly. They lose them because a visitor cannot answer a simple question fast enough, cannot take the next step easily, or runs into one small moment of doubt and leaves.
+
+That matters because local searches are usually urgent. Someone needs a plumber, a haircut, a repair, a table, a quote, or opening hours right now. They are often on a phone, possibly with one hand free. They are not there to admire a design. They are there to decide, in under a minute, whether to call you or the next business on the list.
+
+Here are the mistakes that make that decision go the other way — and how to check your own site for each one.
+
+1. The first screen does not say what you do and where
+
+Open your homepage on a phone. Without scrolling, can a stranger tell:
+
+- What the business does?
+- Which town or area it serves?
+- How to contact it?
+
+If the first screen is only a logo, a slogan like "Quality you can trust," and a large photo, the visitor has to work to understand you. Many will not. A clear first screen is boring in the best way: "Family bakery in [town] — fresh bread, cakes to order, open Tuesday to Sunday," plus a call or message button.
+
+Slogans are fine. They just cannot replace basic information.
+
+2. The phone number is not tappable
+
+This sounds too basic to still happen, but it does. The number is inside an image, written without a link, or buried on a contact page three taps away.
+
+On mobile, your number should be a real tap-to-call link, visible near the top and repeated at the bottom. The same goes for a WhatsApp or messaging button if that is how customers normally reach you. Every extra step between "I want this" and "I contacted them" loses people who were ready to buy.
+
+Test it yourself: open the site on your phone and try to call your own business with one tap. If you cannot, neither can a customer.
+
+3. There are no prices — or even price ranges
+
+Business owners often hide prices because every job is different. Customers understand that. What they do not like is having no idea whether something costs 20 or 200.
+
+You do not need an exact price for everything. A starting price, a typical range, or a short list of common services with prices is enough to answer the real question: "Is this roughly in my budget?" Without that answer, cautious customers leave, and the ones who do call may be the wrong fit anyway.
+
+If your prices truly vary too much, say why, and say what a quote depends on. Silence reads as expensive.
+
+4. The site is slow or heavy on a phone
+
+Large uncompressed photos, autoplaying video, pop-ups, chat widgets, cookie banners, and animation libraries all compete for a slow mobile connection. The visitor sees a blank or half-loaded page and goes back to the search results.
+
+A local business site rarely needs any of that weight. Compress images, keep the homepage focused, and remove anything that delays the moment a visitor can read your services and tap your number. Speed is not a technical vanity metric here; it is the difference between being seen and being skipped.
+
+A simple test: load your site on mobile data, not office Wi-Fi. If you get impatient, your customers already left.
+
+5. Opening hours and location are outdated or ambiguous
+
+Few things damage trust faster than driving to a business that the website said was open, only to find it closed. The same applies to an old address, a map pin in the wrong place, or hours that differ between your website, your social profiles, and your map listing.
+
+Check all three places and make them match. If hours change on holidays, say so on the site before the holiday, not after. And write the address in plain text, not only inside an embedded map, so people can copy it into their own navigation app.
+
+6. The photos do not look like your real business
+
+Stock photos of smiling strangers in a spotless office tell a visitor nothing, and regular customers can tell they are not real. For a local business, real photos do the selling: your actual shopfront, your team at work, your finished jobs, your food, your products on a real shelf.
+
+They do not need to be professional. A clear, well-lit phone photo of the real thing beats a polished stock image, because it answers the question the visitor is actually asking: "Is this a real place, and does it look like somewhere I would go?"
+
+7. The contact form asks for too much
+
+A form with ten required fields, a dropdown for "department," and a mandatory account creation step is a form designed for the business, not the customer. Most local enquiries need three things: a name, a way to reply, and a short message.
+
+Better still, offer more than one route. Some people will call, some will message, some will only fill in a form. If the only option is the one they dislike, you never hear from them — and you never know they existed.
+
+8. There is no easy proof that other people trust you
+
+Visitors look for reassurance before contacting a business they do not know: reviews, years in business, qualifications, guarantees, or examples of past work. If none of that is visible, you are asking for trust without giving a reason.
+
+You do not need to invent anything, and you should not. Link to your real reviews where they already exist, show real examples of your work with the customer's permission, and state plain facts: how long you have operated, what you guarantee, what happens if something goes wrong. Honest, specific proof works better than vague claims like "best in town."
+
+9. Every page asks for something different
+
+Call now. Book online. Join the newsletter. Follow us. Download the app. When a page pushes five different actions, visitors often take none of them.
+
+Pick one main action per page — usually call, message, or book — make it obvious, and let everything else be secondary. A visitor who knows exactly what to do next is far more likely to do it.
+
+A 10-minute check you can do today
+
+You do not need special tools for most of this. On your phone, with mobile data:
+
+1. Open your homepage. Can you say what the business does and where, without scrolling?
+2. Try to call or message the business in one tap.
+3. Find a price or price range for your most common service.
+4. Check the opening hours and address against reality.
+5. Look at the photos. Would a stranger believe this is your real business?
+6. Count the fields in your contact form. Could half of them go?
+7. Find one piece of real proof: a review, an example, a guarantee.
+8. Ask: what is the one thing this page wants me to do?
+
+Every "no" on that list is a place where a ready customer can quietly slip away. Fixing them is usually not a redesign. It is a series of small, unglamorous corrections — clearer text, a tappable number, honest prices, real photos, current hours — that make it easy for people to choose you.
+
+---
+
+If you would rather not fix it yourself
+
+I build simple, mobile-first websites for small and local businesses for 99 USD, paid in USDT: 50% to start and 50% when you approve the finished site. Delivery is 48–72 hours once I have your text and photos. You provide and pay for your own hosting and domain, so the site and its files stay under your control; I build the website itself.
+
+You can see what that looks like here: https://alain314159.github.io/web-en-72h/
+
+If your current site fails a few items on the checklist above, that page explains exactly what is included, what is not, and how to get in touch.

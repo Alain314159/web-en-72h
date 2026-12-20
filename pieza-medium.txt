@@ -1,0 +1,167 @@
+What a small business website actually needs (and what it doesn't)
+
+A practical checklist for owners who need customers to call, message, or visit — not another monthly bill.
+
+Disclosure: This article was written with AI assistance. At the end, I mention a website-building service that I offer myself. The advice below stands on its own whether you hire me, hire someone else, or build the site yourself.
+
+Most small businesses do not need a complicated website.
+
+They need a fast page that answers a few questions clearly: What do you do? Where are you? How much does it roughly cost? How do I contact you?
+
+That sounds obvious, but many owners end up paying every month for a website builder packed with features they never use: a blog nobody reads, animations that slow the page down, an online store with no products, and dashboards they are afraid to touch. The site becomes a subscription, not an asset.
+
+A good small business website is closer to a clear shop window than to a software product. Here is what it actually needs, what it usually does not, and how to think about the real cost before you pay anyone.
+
+What your website actually needs
+
+1. A headline that says what you do, in plain words
+
+A visitor should understand your business in about five seconds, on a phone, probably while distracted.
+
+Weak: “Welcome to our website. Quality and excellence since 2015.”
+
+Clear: “Haircuts, colour, and styling in [your neighbourhood]. Walk-ins welcome.”
+
+Clear: “Home cleaning for apartments and small offices. Book by WhatsApp.”
+
+Clear: “Fresh bread and custom cakes, baked every morning.”
+
+Do not make people decode a slogan to find out whether you can help them. Put the service, the place if it matters, and the next step near the top of the page.
+
+2. Your services, with starting prices if you can give them
+
+People hesitate to contact a business when they have no idea whether it fits their budget. You do not need a price for everything, and some jobs genuinely need a quote. But “from” prices remove a lot of friction.
+
+For example:
+
+- Standard haircut — from $15
+- Deep cleaning, one-bedroom apartment — from $60
+- Custom birthday cake — from $35, order two days ahead
+
+If your prices depend on size, materials, or distance, say what they depend on. “Final price depends on the size of the room; send a photo for a quote” is more useful than silence.
+
+Hiding every price does not make a business look premium. It mostly makes busy people choose the competitor who answered the question.
+
+3. Real photos
+
+Use real photos of your work, your shop, your food, your tools, or your team. They do not need to look like an advertising campaign. Clean, bright, honest photos taken on a phone are usually better than polished stock images of strangers in a perfect office that is clearly not yours.
+
+Show the things a customer is deciding about: the finished haircut, the repaired sink, the cake, the room, the product in someone's hand so they can judge its size.
+
+A few good photos beat thirty similar ones. Choose the clearest, crop out the clutter, and make sure they do not take forever to load on mobile data.
+
+4. One obvious way to contact you
+
+Pick the channel you actually answer, and make it impossible to miss.
+
+That might be a tap-to-call button, a WhatsApp button, a booking link, or a short contact form. It should appear near the top of the page and again at the end. On mobile, a fixed call or message button at the bottom can help, as long as it does not cover the text.
+
+Do not bury your phone number in a footer in small grey letters. Do not offer five contact methods if you only check one of them. A customer who messages you and gets no reply for two days does not care that the website looked modern.
+
+If you take bookings by message, say what to include: name, service, preferred day, and a photo if the job needs one. That saves both sides several rounds of questions.
+
+5. Hours, location, and how to get there
+
+If customers visit you, show your opening hours, your address, and a map link. Mention anything that prevents a wasted trip: closed on Mondays, appointment only, parking nearby, entrance around the side.
+
+If you go to the customer, say which areas you cover. “We work in these neighbourhoods” is more useful than a map pin on an office nobody should visit.
+
+Keep this information updated. Wrong hours are worse than no hours, because someone may travel to a closed door and never come back.
+
+6. A few reasons to trust you
+
+Trust does not require a long “About us” essay. It can be simple, checkable facts:
+
+- How long you have been doing the work
+- What you specialise in
+- Guarantees you genuinely offer
+- Licences or qualifications where they matter
+- Real reviews, linked to the place where people can read the originals
+
+Do not invent testimonials, client logos, or numbers. If you are new, say so plainly and let your photos, prices, and responsiveness do the work. Honesty is a feature, especially for a local business that depends on repeat customers and recommendations.
+
+7. Speed on an ordinary phone
+
+Most of your visitors will probably arrive from a phone, possibly on a slow connection. Your page should load quickly, the text should be readable without zooming, and the buttons should be easy to tap.
+
+This is where simple sites quietly win. A page built with a small amount of code and sensibly sized images can open almost instantly. A page loaded with sliders, pop-ups, chat widgets, tracking scripts, and auto-playing video can make people leave before they ever see your phone number.
+
+Before you approve any website, open it on a mid-range phone with mobile data, not just on fast office Wi-Fi. Time how long it takes before you can read the headline and tap the contact button. That is the experience you are paying for.
+
+What it usually doesn't need
+
+A blog. A blog only helps if you will actually write useful posts on a regular schedule. An empty blog, or one last updated two years ago, makes the business look abandoned. One clear page that answers real customer questions is worth more.
+
+Heavy animations. A gentle fade is fine. Moving text, parallax effects, and loading screens do not sell haircuts, repairs, or cakes. They mostly add weight and things that can break.
+
+An online store you will not maintain. If your customers already order by WhatsApp or phone, and you confirm every order personally, a full store with accounts, carts, and payment settings may be more work than it saves. Start with a clear catalogue and a message button. Add a store later if order volume makes it necessary.
+
+Customer accounts. People do not want another password to book a table or ask for a quote. Keep the path short.
+
+A chatbot. If the bot cannot answer real questions about price, availability, and location, it is just a delay before the customer contacts you anyway. A clear FAQ section and a message button usually work better.
+
+Ten pages. Many small businesses need one strong page, or a handful: home, services, gallery, and contact. More pages mean more text to write, more to keep updated, and more places for outdated prices to hide.
+
+None of these features is bad in itself. They are just answers to problems many small businesses do not have yet. Add a feature when you can name the customer problem it solves.
+
+The real cost: monthly forever vs. a site you own
+
+Website builders are convenient. They let you edit text yourself, they bundle hosting, and you can start without hiring anyone. For some owners, that convenience is worth paying for.
+
+But look at the total, not just the first month. A builder plan in the range of $12 to $30 a month costs roughly $432 to $1,080 over three years, and the bill continues for as long as the site exists. Stop paying, and the site usually goes away. Moving it somewhere else can also be difficult, because you often cannot take the design and files with you.
+
+The alternative is a simple site built for you once, with the files handed over. You still need a domain name and hosting, and those should be in your name and paid by you, so nobody can hold your website hostage. Basic hosting for a small static site can be free or inexpensive, and a domain is typically a modest yearly cost. The trade-off is that bigger changes may require asking whoever built it, or learning a little yourself.
+
+Neither option is automatically right. The question is what you are buying:
+
+- With a builder, you are renting convenience and an editor.
+- With a site you own, you are buying an asset and accepting less hand-holding.
+
+For a business whose website is mainly a shop window with services, prices, photos, and a contact button, renting heavy software forever is often more than the job requires.
+
+A simple structure that works
+
+For many small businesses, this order is enough:
+
+1. Headline: what you do and where
+2. Contact button: call or message
+3. Services with starting prices
+4. Real photos of your work
+5. Short “why choose us” points, using only facts you can stand behind
+6. Hours, location, and areas you cover
+7. Common questions: booking, payment, cancellations, delivery
+8. Contact button again
+
+Write the text the way you would explain it to a customer standing in front of you. Short sentences. Concrete details. No filler about “synergy” or “solutions” unless your customers actually talk that way.
+
+Before you pay anyone, ask these questions
+
+Who owns the domain name? It should be registered to you.
+
+Who owns the website files? You should receive them.
+
+What happens if I stop paying? Know which parts disappear.
+
+What is included, exactly? Pages, photos, text help, contact buttons, map, and revisions should be written down.
+
+What is not included? Hosting, domain fees, ongoing maintenance, and future changes should be stated just as clearly.
+
+How fast will it load on a phone? Ask to see it on a real device and a normal connection.
+
+Can I see examples? Look at the work itself, and make sure anything labelled as a demo is presented as a demo, not as a real client.
+
+A trustworthy builder, freelancer, or agency should answer these without drama. Vague answers here tend to become expensive surprises later.
+
+The short version
+
+Your website does not need to impress other web designers. It needs to help a busy person decide, quickly and with confidence, to call you, message you, or walk through your door.
+
+Clear headline. Services and starting prices. Real photos. One obvious contact button. Hours and location. Honest reasons to trust you. Fast on a phone.
+
+Get those right, and you have most of what a small business website is for. Everything else is optional, and optional things should have to justify their cost.
+
+---
+
+My offer, since I mentioned it at the top: I build exactly this kind of simple, mobile-first business website for a one-time fee of $99 USD, paid in USDT — 50% to start and 50% when you approve the finished site. Delivery is typically 48–72 hours after I have your text and photos. You provide and pay for your own hosting and domain, so they stay in your name; hosting and ongoing maintenance are not included unless we agree on them separately. The examples on my showcase page are demos, labelled as demos, not invented clients. You can see the details and examples here: https://alain314159.github.io/web-en-72h/
+
+Medium topics: Small Business, Web Design, Entrepreneurship, Marketing, Website Development

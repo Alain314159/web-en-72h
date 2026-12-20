@@ -1,0 +1,102 @@
+# Pieza 4 de 5 — Medium (inglés) — AdFoc.us + ShrtFly
+
+> **Uso interno, no pegar:** pega en Medium solo el bloque entre «INICIO DEL ARTÍCULO» y «FIN DEL ARTÍCULO». El título y el subtítulo van en sus campos de Medium. Topics, checklist y resumen en español están al final, fuera del artículo. No publicar sin revisión de Alain.
+
+**Title:** URL Shorteners Won't Make You Rich: The Honest CPM Math Behind AdFoc.us and ShrtFly
+
+**Subtitle:** What $19.25 per 1,000 views really means, who should skip link shorteners entirely, and how the payout and referral terms compare.
+
+---
+
+## INICIO DEL ARTÍCULO (pegar desde aquí)
+
+*Disclosure: This article contains affiliate links. If you sign up through them, I may earn a commission at no extra cost to you. This article was written with AI assistance and checked against the services' official pages and account panels on December 19, 2026. Rates and terms can change, so confirm them in your own account before you rely on them. I am not reporting personal earnings in this article — every dollar figure below is arithmetic from published rates, not a promise of what you will make.*
+
+### The headline number is real. It is also the best case.
+
+Paid URL shorteners have a simple pitch: put an ad step between your link and its destination, and get paid per 1,000 views (CPM). The pitch usually leads with the highest rate on the table. That number is not fake, but it describes a very specific visitor: a first visit that day, from the highest-paying country, counted as valid.
+
+If you run a small website, a download page, or a blog with outbound links people actually click, a shortener can be a modest extra income stream. If you do not have that traffic, it will mostly pay you in disappointment. Here is the math, using two services with very different payout and referral terms.
+
+### AdFoc.us: high top rates, strict traffic rules
+
+AdFoc.us publishes its payout table by country, and I rechecked it on the official site on December 19, 2026. First-view rates per 1,000 views included:
+
+- United States: **$19.25**
+- Spain: **$11.90**
+- Mexico: **$4.55**
+- Most other countries on the table: **$1.40**
+
+That spread is the whole story. One thousand first views from the United States are worth $19.25 before any invalid-traffic deductions. One thousand first views from a $1.40 country are worth $1.40. Same work, same links, roughly fourteen times less money — decided entirely by where your audience lives.
+
+Repeat visits pay much less. On the official table, a US visitor's second view the same day pays $5.78 per 1,000, and by the fifth view it is $0.96 per 1,000. So if the same 1,000 US visitors each clicked five of your links in one day, the naive estimate would be 5 × $19.25 = $96.25. The table's actual sum is $19.25 + $5.78 + $3.85 + $2.89 + $0.96 = **$32.73 for 5,000 views** — an average CPM of about $6.55, not $19.25.
+
+A mixed-audience example makes the same point. Suppose you get 10,000 first views in a month: 2,000 from the US, 2,000 from Spain, 3,000 from Mexico, and 3,000 from $1.40 countries. That is $38.50 + $23.80 + $13.65 + $4.20 = **$80.15**, and only if every view is a first view that day and counts as valid. A small site with 100 views a day (about 3,000 a month) at a blended $4 CPM would gross roughly $12 a month before repeat-view decay and invalid traffic. At a blended $1.40 CPM, the same site grosses about $4.20.
+
+Payout terms matter as much as rates. With AdFoc.us, a month's earnings move to your balance on the 7th of the following month, and you can withdraw by Bitcoin or PayPal from **$10**. To reach that first $10 on first views alone, you would need roughly 520 US views, 841 Spanish views, 2,198 Mexican views, or 7,143 views from $1.40 countries. Balances below the minimum simply wait.
+
+The referral program is the strongest part of the offer: **20% of what your referrals earn, for life**. If a publisher you referred earns $50 in a month, that is $10 to you that month. It is only worth something if the people you refer actually have qualifying traffic, which brings us to the restrictions.
+
+AdFoc.us prohibits traffic from social media and messaging apps, incentivized clicks, and spam. That rules out the way many people would naturally share links — posting them in groups, chats, and feeds. This is a tool for links on your own website or blog, not for blasting links around the internet. Breaking those rules risks your earnings and your account, so treat them as a hard filter, not fine print.
+
+One time-sensitive note from the account panel on December 19, 2026: AdFoc.us announced a holiday bonus running from December 24, 2026 to January 22, 2027 — earn $1 and get +$10, earn $10 and get +$25, earn $50 and get +$100. Check the exact conditions in your own panel before counting on it, and do not build a long-term plan around a seasonal promotion.
+
+If your traffic comes from your own site and skews toward the US or Western Europe, AdFoc.us is worth testing here: [AdFoc.us](https://adfoc.us/?refid=878884) *(affiliate link — I may earn a commission; AI-assisted article, see the disclosure at the top).*
+
+### ShrtFly: lower referral rate, much lower payout threshold
+
+ShrtFly is the opposite trade-off. Its referral program pays **5% of your referrals' earnings, for life** — a quarter of AdFoc.us's rate. A referred publisher earning $50 a month would generate $2.50 a month for you, not $10.
+
+What ShrtFly offers instead is an easier exit: withdrawals in **USDT on the Polygon or BSC networks from $1**, paid once a month after your traffic is reviewed. For a small publisher, the difference between a $1 threshold and a $10 threshold is the difference between testing whether a service actually pays you and waiting months to find out. If you already use a USDT wallet on one of those networks, that low minimum is genuinely useful. If you do not, remember that receiving crypto also means managing a wallet, network choice, and conversion costs yourself — a $1 payout is a test, not an income.
+
+One warning I will not bury: the ShrtFly payout form mentions identity verification, and as of December 19, 2026 I could not confirm whether it is actually required at the first withdrawal. If avoiding identity checks is a hard requirement for you, ask their support and get a clear answer before you invest traffic in the platform, not after you have a balance waiting.
+
+If a $1 USDT threshold matters more to you than the referral rate, you can look at ShrtFly here: [ShrtFly](https://shrtfly.com/ref/alaincruz446) *(affiliate link — I may earn a commission; AI-assisted article, see the disclosure at the top).*
+
+### Who should not use paid shorteners at all
+
+Skip both services if any of these describe you:
+
+- **You have no website.** If your only distribution is social media posts and messaging apps, AdFoc.us traffic rules already disqualify you, and shortener links in chats tend to look like spam anyway.
+- **Your audience is small and in low-CPM countries.** At $1.40 per 1,000 first views, you need over 7,000 valid first views just to reach a $10 payout. That can take a small site many months.
+- **Your links need trust.** An ad interstitial between a reader and a checkout, a signup, or an important document costs conversions and goodwill. Shorteners fit download pages and casual outbound links, not moments where friction loses you a customer.
+- **You need money quickly.** Monthly payout cycles, balance dates, traffic reviews, and minimum thresholds mean even a good month is not cash this week.
+- **You cannot use the payout methods.** Bitcoin or PayPal for AdFoc.us; USDT on Polygon or BSC for ShrtFly, with an unconfirmed identity-verification mention on its payout form. If none of that works for you, the CPM table is irrelevant.
+
+### A realistic way to decide
+
+1. Look at your real analytics: monthly outbound clicks, and the countries they come from. Not page views — clicks on links you would actually wrap.
+2. Price those clicks with the country table, then discount for repeat visitors the same day. If the honest number is under a few dollars a month, your time is probably worth more elsewhere.
+3. Check the traffic rules against where your links actually live. Website links and social/chat links are different worlds here.
+4. Pick based on the bottleneck: AdFoc.us if top-country website traffic and a 20% lifetime referral rate matter most; ShrtFly if proving a payout quickly with a $1 USDT minimum matters most.
+5. Test small, read the terms in your own account, and confirm rates and any bonus conditions before scaling up.
+
+Paid shorteners are neither a scam nor a salary. They are a CPM business with steep country differences, steep repeat-view decay, and strict traffic rules. Run your own numbers first — if they still look good after the honest math, then a test is worth it.
+
+## FIN DEL ARTÍCULO (no pegar nada de aquí en adelante)
+
+---
+
+### Topics de Medium (elegir estos 5)
+
+1. Money
+2. Passive Income
+3. Side Hustle
+4. Blogging
+5. Digital Marketing
+
+### Checklist antes de publicar
+
+- [ ] Título y subtítulo pegados en sus campos; el cuerpo empieza por el disclosure (afiliado + IA) antes del primer enlace.
+- [ ] Solo 2 enlaces en todo el artículo, y cada uno lleva su aviso de afiliado al lado: AdFoc.us y ShrtFly.
+- [ ] No se afirman ganancias propias ni cobros personales; las cifras son ejemplos aritméticos de tarifas publicadas.
+- [ ] Tarifas AdFoc.us reverificadas en la tabla oficial el 2026-12-19 (EE. UU. $19.25, España $11.90, México $4.55, mayoría $1.40; caída por repetición EE. UU. $5.78 → $0.96). Si se publica días después, volver a comprobarlas.
+- [ ] Bono navideño AdFoc.us (24 dic 2026–22 ene 2027): si la publicación sale después del 22 ene 2027, borrar ese párrafo; si sale dentro del periodo, confirmar condiciones en el panel.
+- [ ] Aviso ShrtFly incluido: formulario de cobro menciona verificación de identidad sin confirmar al primer retiro.
+- [ ] Prohibiciones AdFoc.us incluidas: nada de tráfico de redes sociales/mensajería, clics incentivados ni spam.
+- [ ] Revisar normas vigentes de Medium sobre enlaces de afiliado y contenido asistido por IA antes de publicar.
+- [ ] Sin imagen de portada generada con cifras de ganancias; si se añade imagen, que no prometa ingresos.
+
+### Resumen en español (interno)
+
+Artículo Medium en inglés con ángulo de expectativas reales: la tarifa titular de AdFoc.us ($19.25/1.000 EE. UU.) es el mejor caso; se muestra la matemática honesta por país (España $11.90, México $4.55, mayoría $1.40), la caída por visitas repetidas el mismo día ($19.25 → $0.96 en la quinta), un ejemplo mixto de 10.000 visitas ($80.15 si todo fueran primeras visitas válidas) y cuántas visitas hacen falta para llegar al mínimo de $10. AdFoc.us: referido 20% de por vida, cobro Bitcoin/PayPal desde $10, saldo el día 7 del mes siguiente, bono navideño 24 dic 2026–22 ene 2027 ($1→+$10, $10→+$25, $50→+$100), prohibido tráfico de redes sociales/mensajería, clics incentivados y spam. ShrtFly: referido 5% de por vida, cobro USDT Polygon/BSC desde $1 una vez al mes tras revisar tráfico, con aviso de que el formulario menciona verificación de identidad sin confirmar. Sección de quién NO debería usar acortadores y pasos para decidir con analítica propia. Sin fingir ganancias propias. Disclosure de afiliado e IA arriba, antes del primer enlace, y aviso junto a cada uno de los 2 enlaces. Verificación: tarifas AdFoc.us confirmadas en su tabla oficial y términos de ShrtFly (5%, $1 USDT mensual) en sus páginas oficiales el 2026-12-19; ojo, algunas páginas de ayuda de ShrtFly muestran mínimos antiguos ($5/$3) que contradicen su página principal/FAQ ($1) — en el artículo se usa el dato del panel ($1) y se manda confirmar en la cuenta.

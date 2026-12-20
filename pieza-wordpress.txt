@@ -1,0 +1,118 @@
+# Website Builder vs. a Website You Own: The Real 3-Year Cost
+
+**Disclosure:** This article was written with AI assistance and reviewed before publishing. I also sell the website-building service mentioned at the end, so I have a financial interest in that option. There are no affiliate links in this article. Read the numbers, check them against the official pricing pages, and decide for yourself.
+
+A website builder looks cheap because the price is quoted per month. A website you own looks expensive because most of the cost is paid once, up front. That difference in how the price is presented hides the real question:
+
+**What will you have paid after three years — and what will you own at the end of them?**
+
+This comparison is for a simple small-business website: services, prices, photos, opening hours, a map, and a tap-to-call or WhatsApp button. It is not about large online stores, booking platforms, or custom software. Those are different projects with different costs on both sides.
+
+## The 3-year numbers
+
+The builder prices below are the US list prices published in December 2026, before tax, on yearly billing (the cheaper option, paid a year at a time). Prices vary by country and change over time, so treat them as a dated snapshot, not a promise.
+
+| Option | Price used | 3-year total |
+|---|---|---|
+| Wix Light (no online payments) | $17/month, billed yearly | **$612** |
+| Wix Core (payments and bookings) | $29/month, billed yearly | **$1,044** |
+| Squarespace Basic | $19/month, billed yearly | **$684** |
+| A site you own, built for you | $99 once + domain and hosting (example below) | **$144–$324** (example) |
+
+The last row needs its assumptions stated plainly, because there is no single price for "a website you own":
+
+- **Building the site: $99, paid once.** That is the price of my own service, used here as the example. Other freelancers charge less or much more.
+- **Domain: about $15/year in this example** ($45 over three years). Real prices depend on the extension (.com, .net, a country domain) and the registrar. Check the renewal price, not just the first-year discount.
+- **Hosting: $0–$5/month in this example** ($0–$180 over three years). A simple static site can often run on a free tier; cheap shared hosting is the paid end of this range. If your site needs a database, heavy traffic handling, or a store, hosting can cost more.
+
+So the example total is $99 + $45 + $0 = **$144** at the low end, and $99 + $45 + $180 = **$324** at the high end.
+
+Even using the cheapest builder plan in the table, the gap is roughly **$290–$470 over three years**. Against a plan that takes payments, the gap grows to roughly **$720–$900**.
+
+And year four? The builder keeps charging. The site you own only needs its domain and hosting renewed.
+
+## What the table does not include
+
+Honest comparisons have to name what was left out — on both sides.
+
+**Builder costs not counted above:**
+
+- Monthly billing instead of yearly. Paying month to month raises Wix Light to $24/month and Squarespace Basic to $25/month, which adds $72–$84 per year.
+- Domain renewal after a free first year, a professional email address, and paid add-ons or apps.
+- Transaction fees on sales, where they apply. Squarespace Basic, for example, adds a 2% fee on store sales on top of card processing fees.
+- Price rises. Both companies have raised prices before, and a rise applies at your next renewal whether you like it or not.
+
+**Owned-site costs not counted above:**
+
+- Changes. If you cannot edit the files yourself, every text change, new photo, or price update means asking whoever built it — and possibly paying for their time.
+- Maintenance and security if the site uses software that needs updating. A plain static site needs very little; a CMS with plugins needs regular attention.
+- Your own time learning where things are: the registrar account, the hosting panel, backups.
+
+Neither column is "the truth" on its own. The table compares the predictable, unavoidable costs. The extras depend on how you actually use the site.
+
+## The break-even point
+
+A simple way to think about it: at $17/month, a builder passes the $99 one-time building cost in **under six months** ($99 ÷ $17 ≈ 5.8 months). After that, you are paying for the platform, not the website.
+
+If your owned site costs $5/month in hosting, the monthly saving versus a $17 builder plan is $12, so the $99 building cost is recovered in about **eight months**. With free hosting, it is recovered faster. Either way, on a three-year horizon the maths is not close — for a simple site.
+
+## What a builder genuinely does better
+
+Builders are not a scam, and for some people they are the right choice:
+
+- **You can edit everything yourself**, visually, without touching code or asking anyone.
+- **Hosting, security, and updates are handled for you.** There is no panel to learn and nothing to patch.
+- **Built-in tools** for bookings, stores, email marketing, and analytics are one click away.
+- **You can start today** with a template and no waiting for a freelancer.
+
+If you will change your site every week, run a store with changing stock, or simply never want to think about files and hosting, a builder can be worth every cent of the subscription. You are paying for convenience and control, and that is a legitimate thing to buy.
+
+## What owning your site does better
+
+- **No monthly platform fee.** After the build, the only recurring costs are the domain and hosting you choose.
+- **You own the files.** You can move to another host, hand the site to another developer, or keep it running for years without asking a platform's permission.
+- **Speed.** A small hand-built site is usually lighter than a builder page loaded with platform scripts, which matters on slow connections and cheap phones.
+- **No lock-in.** Leaving a builder usually means rebuilding the site from scratch, because the design and structure do not export cleanly. Leaving a host with your own files means uploading the same files somewhere else.
+
+The trade-off is real, though: owning the files also means owning the responsibility. Backups, renewals, and changes are yours unless you arrange help.
+
+## Five questions that decide it
+
+1. **How often will the content change?** Weekly changes favour a builder (or learning to edit). A site that changes a few times a year favours owning.
+2. **Do you need online payments or bookings inside the site?** If yes, compare against the builder plans that include them ($29/month and up in the table), not the cheapest plan.
+3. **Will this business still need the site in three years?** The longer the horizon, the worse a subscription looks.
+4. **Are you comfortable keeping two logins safe** — registrar and hosting — and renewing them on time? If that sounds like a burden, the builder's single account has real value.
+5. **What happens if you stop paying?** With a builder, the site goes offline and the work is effectively gone. With your own files, you can re-upload them anywhere, any time.
+
+## A fair verdict
+
+For a store, a booking-heavy business, or an owner who wants to edit everything personally, a builder is a reasonable, predictable expense.
+
+For a simple site that mostly needs to exist, load fast, show services and prices, and make it easy to call or message you, paying $612–$1,044 over three years for the platform is hard to justify when the same site can be built once and kept for the cost of a domain and basic hosting.
+
+The expensive option is not the one with the bigger first invoice. It is the one that never stops invoicing.
+
+---
+
+## My offer (only if the owned route fits you)
+
+I build simple, mobile-first websites for small businesses — services, prices, photos, map, and tap-to-call/WhatsApp contact — for **99 USD, paid in USDT: half to start, half when you approve the finished site**. Delivery is typically **48–72 hours** once I have your text and photos.
+
+To be clear about what is and is not included: **I only build the website. You provide and pay for your own hosting and domain**, and you receive all the files, so the site is yours to keep or move. Hosting and ongoing maintenance are not included unless we agree them separately.
+
+You can see the service and a live demo here: https://alain314159.github.io/web-en-72h/
+
+If a builder fits your situation better, use one — the comparison above still stands, and now you know what it costs over three years.
+
+---
+
+**Sources for builder prices** (US list prices, before tax, checked December 2026; always confirm on the official pricing page before buying):
+
+- Wix plan prices: https://www.clyro.com/platforms/wix/pricing
+- Squarespace plan prices: https://www.clyro.com/platforms/squarespace/pricing
+
+**Tags:** website builder, small business website, website cost, Wix vs Squarespace, own your website, web design, USDT, freelancer
+
+**Suggested slug:** website-builder-vs-own-website-3-year-cost
+
+**Excerpt:** A builder at $17–$29/month costs $612–$1,044 over three years. A simple site you own can cost $144–$324 in the same period. Here is the full comparison, including what each option does better.
