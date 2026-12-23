@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alain314159.github.io/web-en-72h/sitemap.xml
